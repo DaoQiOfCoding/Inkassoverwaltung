@@ -26,18 +26,15 @@ namespace Inkassoverwaltung
         }
 
 
-
-        protected void RadGridNatuerlichePersonen_NeedDataSource(object sender, GridNeedDataSourceEventArgs e)
+        protected void RadGridPersonen_NeedDataSource(object sender, GridNeedDataSourceEventArgs e)
         {
             List<Person> Person = database.HolePersonen();
-            RadGridNatuerlichePersonen.DataSource = Person;
+            RadGridPersonen.DataSource = Person;
+
         }
 
-        protected void RadGridJuristischePersonen_NeedDataSource(object sender, GridNeedDataSourceEventArgs e)
-        {
-            List<Person> juristischePerson = database.HoleJuristischePersonen();
-            RadGridJuristischePersonen.DataSource = juristischePerson;
-        }
+
+     
 
         
 

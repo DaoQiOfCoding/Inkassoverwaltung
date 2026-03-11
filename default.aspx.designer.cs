@@ -78,39 +78,21 @@ namespace Inkassoverwaltung
         protected global::Telerik.Web.UI.RadMultiPage RadMultiPage1;
 
         /// <summary>
-        /// RadPageViewNatuerlichePersonen-Steuerelement.
+        /// RadPagePersonen-Steuerelement.
         /// </summary>
         /// <remarks>
         /// Automatisch generiertes Feld.
         /// Zum Ändern Felddeklaration aus der Designerdatei in eine Code-Behind-Datei verschieben.
         /// </remarks>
-        protected global::Telerik.Web.UI.RadPageView RadPageViewNatuerlichePersonen;
+        protected global::Telerik.Web.UI.RadPageView RadPagePersonen;
 
         /// <summary>
-        /// RadGridNatuerlichePersonen-Steuerelement.
+        /// RadGridPersonen-Steuerelement.
         /// </summary>
         /// <remarks>
         /// Automatisch generiertes Feld.
         /// Zum Ändern Felddeklaration aus der Designerdatei in eine Code-Behind-Datei verschieben.
         /// </remarks>
-        protected global::Telerik.Web.UI.RadGrid RadGridNatuerlichePersonen;
-
-        /// <summary>
-        /// RadPageViewJuristischePersonen-Steuerelement.
-        /// </summary>
-        /// <remarks>
-        /// Automatisch generiertes Feld.
-        /// Zum Ändern Felddeklaration aus der Designerdatei in eine Code-Behind-Datei verschieben.
-        /// </remarks>
-        protected global::Telerik.Web.UI.RadPageView RadPageViewJuristischePersonen;
-
-        /// <summary>
-        /// RadGridJuristischePersonen-Steuerelement.
-        /// </summary>
-        /// <remarks>
-        /// Automatisch generiertes Feld.
-        /// Zum Ändern Felddeklaration aus der Designerdatei in eine Code-Behind-Datei verschieben.
-        /// </remarks>
-        protected global::Telerik.Web.UI.RadGrid RadGridJuristischePersonen;
+        protected global::Telerik.Web.UI.RadGrid RadGridPersonen;
     }
 }
