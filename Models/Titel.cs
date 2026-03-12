@@ -7,10 +7,9 @@ namespace Inkassoverwaltung.Models
 {
     public class Titel
     {
-        public Titel(int id, string titel)
+        public Titel()
         {
-            this.id = id;
-            this.titel = titel;
+            
         }
 
        public int id { get; set; }

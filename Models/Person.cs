@@ -10,7 +10,7 @@ namespace Models
     {
         public int id { get; set; }
 
-        public string name { get; set; }
+        public string vorname { get; set; }
 
         public string nachname { get; set; }
 
@@ -30,9 +30,9 @@ namespace Models
 
         public string umsatzsteuerId { get; set; }
 
-        public string titel { get; set; }
+        public string titel { get; set; }  // z.B Dr. Dr., Prof., etc.
 
-        public string juristischeform { get; set; }
+        public string juristischeform { get; set; }  // z.B. GmbH, AG, e.V., etc.
         public string handelsregisternr { get; set; }
         public bool IstJurPerson { get; set; }
 
